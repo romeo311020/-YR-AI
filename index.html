@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b09">
+  <title>YR AI | مساعد يلا رياضة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div class="brand-mark">YR<span>·</span></div><div><b>YALLA RIYADA</b><small>AI SPORTS ASSISTANT</small></div></div>
+      <button class="new-chat" id="newChat"><span>＋</span> محادثة جديدة</button>
+      <div class="side-label">مساحة العمل</div>
+      <button class="side-link active"><span>◈</span> المساعد الذكي</button>
+      <div class="side-label history-label">المحادثات الأخيرة</div>
+      <div id="history" class="history-list"><div class="empty-history">ستظهر محادثاتك هنا</div></div>
+      <div class="sidebar-bottom"><div class="status-dot"></div><span>نسخة تجريبية</span><span class="version">BETA 0.1</span></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="فتح القائمة">☰</button>
+        <div class="crumb"><span>YALLA RIYADA</span><i>/</i><b>YR AI</b></div>
+        <div class="top-actions"><span class="beta-pill"><span></span> BETA</span><button id="clearChat" class="icon-btn" title="مسح المحادثة">⌫</button></div>
+      </header>
+
+      <section class="chat-area" id="chatArea">
+        <div class="welcome" id="welcome">
+          <div class="orb"><div class="orb-core">YR<span>AI</span></div><i class="orbit orbit-one"></i><i class="orbit orbit-two"></i></div>
+          <div class="eyebrow"><span></span> INTELLIGENCE FOR EVERY FAN</div>
+          <h1>الرياضة أوضح،<br><em>مع YR AI.</em></h1>
+          <p class="welcome-copy">اسأل عن البطولات والفرق واللاعبين. مساعدك الرياضي من يلا رياضة، في مكان واحد.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="اشرح لي نظام دوري أبطال أوروبا"><span>🏆</span><b>البطولات</b><small>اشرح لي نظام دوري أبطال أوروبا</small><i>↙</i></button>
+            <button class="suggestion" data-prompt="ما الفرق بين أسلوب لعب لاعب الوسط وصانع الألعاب؟"><span>⚽</span><b>تحليل اللاعبين</b><small>ما الفرق بين لاعب الوسط وصانع الألعاب؟</small><i>↙</i></button>
+            <button class="suggestion" data-prompt="اعرض ترتيب الدوري الإنجليزي الحالي"><span>📊</span><b>ترتيب الدوريات</b><small>اعرض ترتيب الدوري الإنجليزي الحالي</small><i>↙</i></button>
+            <button class="suggestion" data-prompt="ما أبرز المعلومات عن نادي ريال مدريد؟"><span>🛡</span><b>الأندية</b><small>ما أبرز المعلومات عن ريال مدريد؟</small><i>↙</i></button>
+          </div>
+        </div>
+        <div class="messages" id="messages"></div>
+        <div id="typing" class="typing hidden"><span></span><span></span><span></span><small>YR AI يجهّز الإجابة</small></div>
+      </section>
+
+      <footer class="composer-wrap">
+        <form class="composer" id="chatForm">
+          <textarea id="question" rows="1" maxlength="1200" placeholder="اسأل YR AI عن لاعب، بطولة أو مباراة..." aria-label="اكتب سؤالك"></textarea>
+          <button class="send-btn" id="sendBtn" type="submit" aria-label="إرسال"><span>➤</span></button>
+        </form>
+        <div class="composer-meta"><span>قد يخطئ الذكاء الاصطناعي؛ راجع المصادر قبل اعتماد الإحصائيات.</span><span>POWERED BY <b>YR AI</b></span></div>
+      </footer>
+    </main>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
